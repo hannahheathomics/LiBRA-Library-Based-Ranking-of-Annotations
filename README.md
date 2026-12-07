@@ -21,11 +21,7 @@ If you use LiBRA or the protocol, please cite:
 
 ## Contributing
 
-Library maintainers and GNPS2 contributors are welcome to suggest documentation updates. Please open an issue or pull request and follow the [maintenance workflow](#maintenance-workflow) above.
-
-## License
-
-TODO: Choose a license (e.g., MIT for code, CC BY 4.0 for documentation).
+Library maintainers and GNPS2 contributors are welcome to suggest documentation updates. Please open an issue.
 
 ## Contact
 
