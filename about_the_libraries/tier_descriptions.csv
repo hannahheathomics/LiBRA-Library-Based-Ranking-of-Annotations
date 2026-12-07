@@ -1,0 +1,7 @@
+Tier,Description
+1. Authentic standards or experimentally validated compounds,"Includes authentic standards, purified natural products, and individually synthesized compounds with experimentally confirmed identities."
+2. GNPS-Library (community-curated),"Community-curated library that contains a mix of standards, synthesized, putatively annotated, and computationally derived compounds"
+3. Verified computational or multiplex synthesis libraries,"Libraries formed by multiplex synthesis or computational methods that are confirmed by standards, or have molecular formulas assigned"
+4. Multiplex synthesis,"Libraries formed by multiplex synthesis, with less comprehensive structural verification"
+5. Less confident computational libraries,Computational libraries generated through network propagation or MassQL queries with less confident annotation or structural verification
+6. Conjugate library,"Library of predicted conjugations across 1.32 billion MS/MS spectra. Includes 24,227,439 MS/MS without structural verification"
